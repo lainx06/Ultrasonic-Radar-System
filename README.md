@@ -4,8 +4,7 @@
 ---
 
 ## Demo
-> 📹 *Add your screen recording or GIF here — record your phone pointing at the dashboard while waving your hand in front of the sensor*
-
+[![Radar Demo](https://img.youtube.com/vi/52-wqlZ-nuo/0.jpg)](https://youtube.com/shorts/52-wqlZ-nuo)
 ---
 
 ## How It Works
